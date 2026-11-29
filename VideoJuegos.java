@@ -18,10 +18,10 @@ public class VideoJuegos {
             System.out.println("Menu de Videojuegos");
             System.out.println("1. Agregar video juego");
             System.out.println("2. Mostrar lista de videojuegos");
-            System.out.println("3. Modificar precio de un videojuego");
+            System.out.println("3. Modificar el precio de un videojuego");
             System.out.println("4. Salir");
             
-            System.out.println("Seleccione una opcion");
+            System.out.println("Seleccione una de estas opciones");
             opcion = entrada.nextInt();
             
             switch (opcion) {
@@ -38,7 +38,7 @@ public class VideoJuegos {
                     System.out.println("¡Hasta pronto!.....");
                     break;
                 default:
-                    System.out.println("Eleccion invalida");
+                    System.out.println("Elección invalida");
             }
             
         } while (opcion != 4);
@@ -79,7 +79,7 @@ public class VideoJuegos {
         
         mostrarVideojuegos();
         
-        System.out.println("Ingrese el numero del video juego que desea modificar: "); 
+        System.out.println("Ingrese el número del video juego que desea modificar: "); 
         int indice = entrada.nextInt() -1;
         
         if(indice >=0 && indice <videoJuegos.length && videoJuegos[indice][0] != null){
